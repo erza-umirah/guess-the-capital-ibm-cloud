@@ -1,6 +1,6 @@
 # Guess the Capital – IBM Cloud Deployment
 
-**Live Demo:** [https://guess-the-capital.2ia71m12zsoh.us-south.codeengine.appdomain.cloud/](https://guess-the-capital.2ia71m12zsoh.us-south.codeengine.appdomain.cloud/)
+Deployment status: Deployed to IBM Code Engine during the course lab. The demo is no longer active, as the lab environment was temporary.
 
 ## 1. Project Overview
 
